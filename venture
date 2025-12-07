@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Found & Furnished | Sustainable AR Furniture</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background:#f0f6f1; color:#222; }
+        header { padding: 80px 20px; background:#1a3d2d; color:#fff; text-align:center;}
+        h1 { font-size: 42px; margin-bottom:10px;}
+        p { font-size:18px; line-height:1.5; }
+        h2 { font-size:32px; margin-bottom:20px;}
+        section { padding:60px 10vw; text-align:center;}
+        .cta { background:#2ecc71; color:#fff; padding:15px 35px; text-decoration:none; font-size:18px; border-radius:8px;}
+        .features, .benefits { display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:40px;}
+        .card { background:#fff; border-radius:12px; width:280px; padding:25px; box-shadow:0 0 15px rgba(0,0,0,0.1);}
+        footer { background:#1a3d2d; color:#fff; padding:30px; font-size:14px; text-align:center;}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Found & Furnished</h1>
+    <p>Eco-conscious furniture you can visualise before buying.</p>
+    <a href="mailto:foundandfurnish@gmail.com" class="cta">Explore Our Collection</a>
+</header>
+
+<section id="problem">
+    <h2>Why We Exist</h2>
+    <p>
+        Most stylish furniture is mass-produced, wasteful, and short-lived.  
+        Young buyers want comfort, sustainability & transparency — but rarely get all three in one place.
+    </p>
+</section>
+
+<section id="solution">
+    <h2>Our Solution</h2>
+    <p>
+        We craft beautifully upcycled, long-lasting furniture while letting you preview it in your home using AR.  
+        Every product's origin, material history & carbon impact is verified and traceable through blockchain.
+    </p>
+</section>
+
+<section id="features">
+    <h2>What Makes Us Different</h2>
+    <div class="features">
+        <div class="card"><h3>🌿 Sustainable Build</h3><p>Made from reclaimed wood & recycled materials.</p></div>
+        <div class="card"><h3>📱 AR Visualisation</h3><p>Place furniture virtually in your room before buying.</p></div>
+        <div class="card"><h3>🔗 Blockchain Transparency</h3><p>Track origin and environmental impact with trust.</p></div>
+    </div>
+</section>
+
+<section id="benefits">
+    <h2>Why You'll Love It</h2>
+    <div class="benefits">
+        <div class="card"><h3>Smart + Stylish</h3><p>Minimalist designs that match modern spaces.</p></div>
+        <div class="card"><h3>Eco-Positive Choice</h3><p>Reduce waste while upgrading your lifestyle.</p></div>
+        <div class="card"><h3>Perfect for 20–30Y</h3><p>Affordable, aesthetic & aligned with your values.</p></div>
+    </div>
+</section>
+
+<section>
+    <h2>Try AR demo or place an order?</h2>
+    <a href="mailto:foundandfurnish@gmail.com" class="cta">Book a Demo</a>
+</section>
+
+<footer>
+    <p>© 2025 Found & Furnished | Sustainable AR Furniture</p>
+    <p>Contact: 📩 foundandfurnish@gmail.com | 📞 +91 XXXXX XXXXX</p>
+    <p>Follow Us: Instagram | LinkedIn</p>
+</footer>
+
+</body>
+</html>
